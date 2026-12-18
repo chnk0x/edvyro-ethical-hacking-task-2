@@ -1,0 +1,23 @@
+HTTP/1.1 401 Unauthorized
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Content-Type: text/html; charset=utf-8
+Content-Length: 996
+ETag: W/"3e4-I70ZBblmH3qNC3SLB5Me92yE7Xw"
+Date: Fri, 18 Dec 2026 10:05:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Log in | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="brand" href="/">Vidyanta Notice Board</a>
+<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>
+<nav><a href="/login">Log in</a></nav></header>
+<main><h1>Log in</h1><p class="error">No account with that email.</p>
+<form method="post" action="/login"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="username">
+<label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password">
+<button>Log in</button></form></main>
+<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>
+</body></html>

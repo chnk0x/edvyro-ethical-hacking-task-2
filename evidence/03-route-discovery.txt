@@ -1,0 +1,14 @@
+===== / =====
+HTTP 200
+===== /login =====
+HTTP 200
+===== /search =====
+HTTP 200
+===== /notices/1 =====
+HTTP 200
+===== /notices/2 =====
+HTTP 200
+===== /notices/3 =====
+HTTP 200
+===== /robots.txt =====
+HTTP 404

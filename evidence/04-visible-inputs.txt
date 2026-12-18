@@ -1,0 +1,57 @@
+===== /login =====
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Log in | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="brand" href="/">Vidyanta Notice Board</a>
+<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>
+<nav><a href="/login">Log in</a></nav></header>
+<main><h1>Log in</h1>
+<form method="post" action="/login"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="username">
+<label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password">
+<button>Log in</button></form></main>
+<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>
+</body></html>
+===== /search =====
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="brand" href="/">Vidyanta Notice Board</a>
+<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>
+<nav><a href="/login">Log in</a></nav></header>
+<main><h1>Search</h1><p>3 result(s) for <b></b></p><ul class="notices"><li><a href="/notices/1">Mid-semester exam timetable</a> <time>2026-11-20</time></li><li><a href="/notices/2">Library hours during exams</a> <time>2026-11-24</time></li><li><a href="/notices/3">Exam rules</a> <time>2026-11-26</time></li></ul></main>
+<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>
+</body></html>
+===== /notices/1 =====
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mid-semester exam timetable | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="brand" href="/">Vidyanta Notice Board</a>
+<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>
+<nav><a href="/login">Log in</a></nav></header>
+<main><article><h1>Mid-semester exam timetable</h1><time>2026-11-20</time><p>The timetable is in <a href="/files?name=timetable-dec.txt">the files area</a>.</p>
+<p>Check your <strong>room number</strong> before the first paper.</p></article>
+<section><h2>Comments</h2><ul class="comments"><li><strong>Rohan Das</strong> <time>2026-11-21</time><p>Thanks for sharing. Is room 204 in the old block?</p></li><li><strong>Meera Iyer</strong> <time>2026-11-21</time><p>Yes, first floor of the old block.</p></li></ul><p><a href="/login">Log in</a> to comment.</p></section></main>
+<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>
+</body></html>
+===== /notices/2 =====
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Library hours during exams | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="brand" href="/">Vidyanta Notice Board</a>
+<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>
+<nav><a href="/login">Log in</a></nav></header>
+<main><article><h1>Library hours during exams</h1><time>2026-11-24</time><p>The library stays open until <strong>9 pm</strong> from 1 to 19 December. Silent zones are on the first floor.</p></article>
+<section><h2>Comments</h2><ul class="comments"><li>No comments yet.</li></ul><p><a href="/login">Log in</a> to comment.</p></section></main>
+<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>
+</body></html>
+===== /notices/3 =====
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exam rules | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="brand" href="/">Vidyanta Notice Board</a>
+<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>
+<nav><a href="/login">Log in</a></nav></header>
+<main><article><h1>Exam rules</h1><time>2026-11-26</time><p>Read the <a href="/files?name=exam-rules.txt">exam rules</a> before your first paper. <em>Phones stay in your bag.</em></p></article>
+<section><h2>Comments</h2><ul class="comments"><li>No comments yet.</li></ul><p><a href="/login">Log in</a> to comment.</p></section></main>
+<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>
+</body></html>

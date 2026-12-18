@@ -1,0 +1,41 @@
+===== /files?name=timetable-dec.txt =====
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Content-Type: text/plain; charset=utf-8
+Content-Length: 504
+ETag: W/"1f8-i7dmpZg+AJGZfVxeoZGjLuGOXWM"
+Date: Fri, 18 Dec 2026 09:55:34 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+Mid-semester exam timetable, December 2026 (fictional)
+
+Day        Date     Paper                     Time    Room
+Monday     7 Dec    Data Structures           10:00   204 (old block)
+Tuesday    8 Dec    Discrete Mathematics      10:00   204 (old block)
+Wednesday  9 Dec    Database Systems          14:00   112 (main block)
+Thursday   10 Dec   Computer Networks         10:00   118 (main block)
+Friday     11 Dec   Technical Writing         14:00   Hall B
+
+Bring your ID card. Arrive 15 minutes early.
+===== /files?name=exam-rules.txt =====
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Content-Type: text/plain; charset=utf-8
+Content-Length: 341
+ETag: W/"155-valIph3lcN1qEnsUx4+/TefNhmQ"
+Date: Fri, 18 Dec 2026 09:55:34 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+Exam rules (fictional)
+
+1. Phones, smart watches and notes stay in your bag at the front of the room.
+2. Write your roll number on every answer sheet.
+3. You may leave after the first 45 minutes, not in the last 15.
+4. Ask the invigilator for extra sheets; never borrow from another student.
+5. Anyone found copying gets zero for the paper.

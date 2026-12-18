@@ -1,0 +1,20 @@
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Content-Type: text/html; charset=utf-8
+Content-Length: 920
+ETag: W/"398-XlVjy2hkhYgsp0BeRTcnQo8sdaU"
+Date: Fri, 18 Dec 2026 09:48:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notices | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="brand" href="/">Vidyanta Notice Board</a>
+<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>
+<nav><a href="/login">Log in</a></nav></header>
+<main><h1>Notices</h1><ul class="notices"><li><a href="/notices/1">Mid-semester exam timetable</a> <time>2026-11-20</time></li><li><a href="/notices/2">Library hours during exams</a> <time>2026-11-24</time></li><li><a href="/notices/3">Exam rules</a> <time>2026-11-26</time></li></ul></main>
+<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>
+</body></html>
